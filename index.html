@@ -1,0 +1,225 @@
+<title>William Andrade Silva de Oliveira</title>
+<meta name="description" content="Página de apresentação — William Andrade Silva de Oliveira">
+
+<style>
+  :root {
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #6b6b6b;
+    --border: #e6e6e6;
+    --accent: #2f6f4f;
+    --accent-soft: #eaf3ee;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --surface: #1a1a1a;
+      --text: #f2f2f2;
+      --text-muted: #a3a3a3;
+      --border: #2a2a2a;
+      --accent: #6fbf94;
+      --accent-soft: #163425;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #121212;
+    --surface: #1a1a1a;
+    --text: #f2f2f2;
+    --text-muted: #a3a3a3;
+    --border: #2a2a2a;
+    --accent: #6fbf94;
+    --accent-soft: #163425;
+  }
+
+  :root[data-theme="light"] {
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #6b6b6b;
+    --border: #e6e6e6;
+    --accent: #2f6f4f;
+    --accent-soft: #eaf3ee;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header.hero {
+    padding: 96px 0 64px;
+    text-align: center;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 0 0 12px;
+    letter-spacing: -0.02em;
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 18px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  section {
+    padding: 40px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin: 0 0 20px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .info-label {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .info-value {
+    font-size: 16px;
+    word-break: break-word;
+  }
+
+  .contact-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+
+  a.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: opacity 0.15s ease;
+  }
+
+  a.button:hover {
+    opacity: 0.88;
+  }
+
+  footer {
+    padding: 40px 0 64px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="badge">Microempreendedor Individual</span>
+    <h1>William Andrade Silva de Oliveira</h1>
+    <p class="subtitle">Página de apresentação e contato profissional.</p>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <div class="card">
+      <p style="margin:0">
+        Bem-vindo(a) à página de apresentação de William Andrade Silva de Oliveira,
+        Microempreendedor Individual sediado em Mauá, SP.
+        Entre em contato pelo e-mail abaixo para mais informações sobre
+        produtos e serviços.
+      </p>
+    </div>
+  </section>
+
+  <section id="dados">
+    <h2>Dados cadastrais</h2>
+    <div class="card">
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">CNPJ</span>
+          <span class="info-value">68.162.334/0001-03</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Endereço</span>
+          <span class="info-value">R. Bernardino José Soares, 62 — Jardim Hélida<br>Mauá — SP<br>CEP 09.330-848</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <div class="card">
+      <div class="info-item">
+        <span class="info-label">E-mail</span>
+        <span class="info-value">contato@will.com</span>
+      </div>
+      <div class="contact-actions">
+        <a class="button" href="mailto:contato@will.com">Enviar e-mail</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> William Andrade Silva de Oliveira — Todos os direitos reservados.
+  </footer>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
